@@ -1,4 +1,3 @@
-# pocket
 # 💼 Pocket
 
 Pocket est une plateforme de portefeuille numérique (fintech) permettant aux utilisateurs de gérer leur argent, d’effectuer des transferts et de suivre leurs transactions en toute sécurité.
