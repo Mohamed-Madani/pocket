@@ -1,4 +1,5 @@
 from app.db.database import SessionLocal
+from app.services.user_service import UserService
 
 def get_db():
     db = SessionLocal()
