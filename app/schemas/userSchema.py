@@ -1,6 +1,7 @@
 from pydantic import BaseModel
 import uuid
 from datetime import datetime
+from typing import Optional
 
 class UserCreate(BaseModel):
     email: str
@@ -9,10 +10,10 @@ class UserCreate(BaseModel):
     last_name: str
     phone_number: str
 class UserUpdate(BaseModel):
-    email: str
-    first_name: str
-    last_name: str
-    phone_number: str
+    email: Optional[str] = None
+    first_name: Optional[str] = None
+    last_name: Optional[str] = None
+    phone_number: Optional[str] = None
     
 class UserLogin(BaseModel):
     email: str
@@ -23,6 +24,6 @@ class UserResponse(BaseModel):
     email: str
     first_name: str
     last_name: str
-    phone_number: datetime
+    phone_number: str
     created_at: datetime
     updated_at: datetime
